@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner_image.png" alt="HarbourFresh_banner" width="100%">
+</p>
 # HarbourFresh Food: A Tale of Production & Packaging-Investment Optimization
 
 > What should a fresh-meal producer make each week, taking into consideration uncertain demand, and should it invest in more packaging capacity, when the highest expected profit is not the lowest-risk choice?
