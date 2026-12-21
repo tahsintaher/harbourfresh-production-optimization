@@ -31,6 +31,10 @@ HarbourFresh is a fictional Auckland producer of three ready-to-eat meals: chick
 - **A second machine is never worth it.** It earns NZD 45,000 less than the upgrade in every demand state.
 - **Upgrading depends on high demand lasting.** It has the highest expected 52-week payoff (NZD 925,497) but also the highest risk.
 
+<p align="center">
+  <img src="Decision_Tree.png" alt="Decision tree with payoff" width="75%">
+</p>
+
 ## 4. Recommendation
 
 1. Produce the 1,000 / 850 / 500 plan weekly and budget for about NZD 15.5k profit per week.
