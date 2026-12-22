@@ -1,11 +1,12 @@
 <p align="center">
   <img src="outputs/banner_image.png" alt="HarbourFresh_banner" width="100%">
 </p>
+
 # HarbourFresh Food: A Tale of Production & Packaging-Investment Optimization
 
-> What should a fresh-meal producer make each week, taking into consideration uncertain demand, and should it invest in more packaging capacity, when the highest expected profit is not the lowest-risk choice?
+> ## What should a fresh-meal producer make each week, taking into consideration uncertain demand, and should it invest in more packaging capacity, when the highest expected profit is not the lowest-risk choice?
 
-> ## Tools Used: Excel · Solver (Simplex LP / MILP) · Monte Carlo simulation · Decision analysis · Payoff Table & Decision Tree
+> #### Tools Used: Excel · Solver (Simplex Linear Programming, Mixed Integer Linear Programming) · Monte Carlo simulation · Decision analysis · Payoff Table & Decision Tree
 
 ---
 
@@ -22,7 +23,7 @@ HarbourFresh is a fictional Auckland producer of three ready-to-eat meals: chick
 | Step | Method | Output |
 |---|---|---|
 | 1. Baseline | Data cleaning, weekly profit model, what-if analysis, discrete demand scenarios | Profit baseline and key sensitivities |
-| 2. Optimization | Linear program, then mixed-integer model (25-meal batches, expansion as binary choice) | Best weekly plan and 52-week payoff |
+| 2. Optimization | Linear programming, then integrated mixed-integer model LP (25-meal batches), expansion as binary choice | Best weekly plan and 52-week payoff |
 | 3. Risk | Monte Carlo simulation (5,000 weeks, common random numbers), dependence test | Profit spread, downside risk, plan comparison |
 | 4. Investment | Payoff table, maximax/maximin/minimax regret / EMV, EVPI, decision tree | Expansion recommendation |
 
@@ -54,12 +55,13 @@ HarbourFresh is a fictional Auckland producer of three ready-to-eat meals: chick
 ## 6. Repository structure
 
 ```
-├── workbook/      # Excel model (inputs, formulas, Solver setups, simulation)
-├── report/        # Report and one-page executive summary (PDF)
-├── outputs/       # Charts: what-if, S-curve, decision tree, EMV sensitivity
+├── workbook/      # Excel model (inputs, formulas, Solver setups, simulation, net payoffs)
+├── report/        # One-page executive summary & full  report (PDF)
+├── outputs/       # Charts: what-if, decision tree, Expected Payoff vs Demand
 └── README.md
 ```
 
 ---
-**Please take consent from the author before reusing this. 
-**Author:** Tahsin Taher · [LinkedIn](https://www.linkedin.com/in/tahsintaher)
+>Please take consent from the author before reusing this.
+
+>**Author:** Tahsin Taher · [LinkedIn](https://www.linkedin.com/in/tahsintaher)
