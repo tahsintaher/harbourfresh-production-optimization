@@ -36,7 +36,8 @@ HarbourFresh is a fictional Auckland producer of three ready-to-eat meals: chick
 - **Upgrading depends on high demand lasting.** It has the highest expected 52-week payoff (NZD 925,497) but also the highest risk.
 
 <p align="center">
-  <img src="outputs/Decision_Tree.png" alt="Decision tree with payoff" width="75%">
+  <img src="outputs/What-if_Analysis.png" alt="Decision tree with payoff" width="48%">
+  <img src="outputs/Decision_Tree.png" alt="Decision tree with payoff" width="48%">
 </p>
 
 ## 4. Recommendation
