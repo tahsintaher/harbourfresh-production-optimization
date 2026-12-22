@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner_image.png" alt="HarbourFresh_banner" width="100%">
+  <img src="outputs/banner_image.png" alt="HarbourFresh_banner" width="100%">
 </p>
 # HarbourFresh Food: A Tale of Production & Packaging-Investment Optimization
 
@@ -35,7 +35,7 @@ HarbourFresh is a fictional Auckland producer of three ready-to-eat meals: chick
 - **Upgrading depends on high demand lasting.** It has the highest expected 52-week payoff (NZD 925,497) but also the highest risk.
 
 <p align="center">
-  <img src="Decision_Tree.png" alt="Decision tree with payoff" width="75%">
+  <img src="outputs/Decision_Tree.png" alt="Decision tree with payoff" width="75%">
 </p>
 
 ## 4. Recommendation
